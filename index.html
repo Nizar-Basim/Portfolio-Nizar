@@ -1,0 +1,644 @@
+<ul style="list-style: none; line-height: 2;">
+                    <li>> <strong style="color: #ffd700;">Handled B<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sheik Nizar Basim B | Security Engineer & Cloud Security Specialist</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background: #0a0e27;
+            color: #00ff41;
+            overflow-x: hidden;
+        }
+
+        .matrix-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            opacity: 0.1;
+        }
+
+        .scan-line {
+            position: fixed;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #00ff41, transparent);
+            animation: scan 4s linear infinite;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        @keyframes scan {
+            0% { top: 0; }
+            100% { top: 100%; }
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 14, 39, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            border-bottom: 2px solid #00ff41;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #00ff41;
+            text-shadow: 0 0 10px #00ff41;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #00ff41;
+            text-decoration: none;
+            transition: all 0.3s;
+            padding: 0.5rem 1rem;
+            border: 1px solid transparent;
+        }
+
+        .nav-links a:hover {
+            border: 1px solid #00ff41;
+            box-shadow: 0 0 10px #00ff41;
+            background: rgba(0, 255, 65, 0.1);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .glitch {
+            font-size: 4rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            position: relative;
+            text-shadow: 0 0 20px #00ff41;
+            animation: glitch 1s infinite;
+        }
+
+        @keyframes glitch {
+            0%, 100% { text-shadow: 0 0 20px #00ff41; }
+            25% { text-shadow: -2px 0 20px #ff0000, 2px 0 20px #00ff41; }
+            50% { text-shadow: 2px 0 20px #0000ff, -2px 0 20px #00ff41; }
+            75% { text-shadow: -2px 0 20px #ffff00, 2px 0 20px #00ff41; }
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            margin-top: 1rem;
+            color: #0ff;
+            text-shadow: 0 0 10px #0ff;
+        }
+
+        .typing-effect {
+            overflow: hidden;
+            border-right: 3px solid #00ff41;
+            white-space: nowrap;
+            animation: typing 3s steps(40) infinite, blink 0.75s step-end infinite;
+            margin: 2rem 0;
+        }
+
+        @keyframes typing {
+            0%, 100% { width: 0; }
+            50% { width: 100%; }
+        }
+
+        @keyframes blink {
+            0%, 100% { border-color: transparent; }
+            50% { border-color: #00ff41; }
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: rgba(255, 215, 0, 0.2);
+            border: 2px solid #ffd700;
+            color: #ffd700;
+            margin: 0.5rem;
+            border-radius: 5px;
+            font-weight: bold;
+            text-shadow: 0 0 10px #ffd700;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 0 10px rgba(255, 215, 0, 0.5); }
+            50% { box-shadow: 0 0 20px rgba(255, 215, 0, 0.8); }
+        }
+
+        .section {
+            padding: 4rem 0;
+            border-top: 1px solid rgba(0, 255, 65, 0.2);
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            color: #0ff;
+            text-shadow: 0 0 15px #0ff;
+        }
+
+        .terminal-box {
+            background: rgba(0, 20, 40, 0.9);
+            border: 2px solid #00ff41;
+            border-radius: 5px;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            box-shadow: 0 0 20px rgba(0, 255, 65, 0.3);
+            transition: all 0.3s;
+        }
+
+        .terminal-box:hover {
+            box-shadow: 0 0 30px rgba(0, 255, 65, 0.6);
+            transform: translateY(-5px);
+        }
+
+        .terminal-header {
+            color: #ff0000;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .skill-card {
+            background: linear-gradient(135deg, rgba(0, 255, 65, 0.1), rgba(0, 255, 255, 0.1));
+            border: 1px solid #00ff41;
+            padding: 1.5rem;
+            border-radius: 10px;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .skill-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(0, 255, 65, 0.5);
+        }
+
+        .skill-title {
+            color: #ff0;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 10px #ff0;
+        }
+
+        .skill-list {
+            list-style: none;
+            line-height: 1.8;
+        }
+
+        .skill-list li:before {
+            content: "> ";
+            color: #00ff41;
+        }
+
+        .project-card {
+            background: rgba(0, 20, 40, 0.8);
+            border: 2px solid #0ff;
+            padding: 2rem;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+
+        .project-card:hover {
+            border-color: #00ff41;
+            box-shadow: 0 0 30px rgba(0, 255, 255, 0.4);
+        }
+
+        .project-title {
+            font-size: 1.5rem;
+            color: #ff0;
+            margin-bottom: 1rem;
+        }
+
+        .project-link {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.5rem 1.5rem;
+            background: transparent;
+            border: 2px solid #00ff41;
+            color: #00ff41;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .project-link:hover {
+            background: #00ff41;
+            color: #0a0e27;
+            box-shadow: 0 0 20px #00ff41;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            color: #ff0;
+            text-shadow: 0 0 20px #ff0;
+            font-weight: bold;
+        }
+
+        .stat-label {
+            color: #0ff;
+            margin-top: 0.5rem;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .contact-item {
+            background: rgba(0, 255, 65, 0.1);
+            border: 1px solid #00ff41;
+            padding: 1.5rem;
+            border-radius: 5px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .contact-item:hover {
+            background: rgba(0, 255, 65, 0.2);
+            box-shadow: 0 0 20px rgba(0, 255, 65, 0.4);
+        }
+
+        .contact-item a {
+            color: #0ff;
+            text-decoration: none;
+        }
+
+        .achievement-box {
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(255, 165, 0, 0.1));
+            border: 2px solid #ffd700;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(10, 14, 39, 0.9);
+            border-top: 2px solid #00ff41;
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 768px) {
+            .glitch {
+                font-size: 2rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .nav-links {
+                gap: 0.5rem;
+                font-size: 0.9rem;
+            }
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <canvas class="matrix-bg" id="matrix"></canvas>
+    <div class="scan-line"></div>
+
+    <nav>
+        <div class="logo">[SNB://CYBER]</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1 class="glitch">SHEIK NIZAR BASIM B</h1>
+        <p class="subtitle">[ SECURITY ENGINEER | CLOUD SECURITY  ]</p>
+        <p class="typing-effect">Cloud Security | SIEM Integration | Network Forensics</p>
+    </section>
+
+    <div class="container">
+        <section id="about" class="section">
+            <h2 class="section-title">// PROFILE</h2>
+            <div class="terminal-box">
+                <div class="terminal-header">root@system:~$ cat profile.txt</div>
+                <p style="line-height: 1.8;">
+                    Security Engineer with strong experience in cloud security, SIEM integrations, and network forensics. Specialized in Azure security architecture, threat detection, and incident response. Performed network forensic audits identifying critical infrastructure vulnerabilities, SIEM integrations across Azure, Wazuh, and SolarWinds platforms. Expert in BEC investigations, DFIR recovery, and implementing comprehensive security monitoring solutions. Skilled in threat analysis aligned with MITRE ATT&CK framework and cloud security best practices.
+                </p>
+            </div>
+
+            <div class="achievement-box">
+                <div class="terminal-header" style="color: #ffd700;">🎯 Key Contributions</div>
+                <ul style="list-style: none; line-height: 2;">
+                    <li>> Conducted network forensic audit identifying critical perimeter firewall configuration issues</li>
+                    <li>> Developed in-house Threat Intelligence Dashboard</li>
+                    <li>> Successfully handled critical BEC investigations with account takeover detection</li>
+                    <li>> Implemented SIEM integrations for Azure, Wazuh, and SolarWinds monitoring platforms</li>
+                    <li>> Wazuh SIEM AWS integration for enhanced cloud security</li>
+                </ul>
+            </div>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">20+</div>
+                    <div class="stat-label">Integrations completed</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">30%</div>
+                    <div class="stat-label">SOC Visibility Improvement</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">40%</div>
+                    <div class="stat-label">Config Time Reduction</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Custom Usecase Developed</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <h2 class="section-title">// ARSENAL</h2>
+            <div class="grid">
+                <div class="skill-card">
+                    <div class="skill-title">Security Monitoring & IR</div>
+                    <ul class="skill-list">
+                        <li>Alert Triage</li>
+                        <li>Phishing Analysis</li>
+                        <li>BEC Response</li>
+                        <li>DFIR</li>
+                        <li>Email Header Analysis</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-title">SIEM Tools</div>
+                    <ul class="skill-list">
+                        <li>IBM QRadar</li>
+                        <li>Microsoft Sentinel</li>
+                        <li>Wazuh</li>
+                        <li>Rapid7</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-title">EDR & NDR</div>
+                    <ul class="skill-list">
+                        <li>CrowdStrike Falcon</li>
+                        <li>Darktrace</li>
+                        <li>TrendMicro</li>
+                        <li>SolarWinds Network Monitor</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-title">Network Security</div>
+                    <ul class="skill-list">
+                        <li>Snort & Suricata (IDS/IPS)</li>
+                        <li>Wireshark</li>
+                        <li>TCPDUMP</li>
+                        <li>Firewall configuration</li>
+                        <li>WAF Policy Creation and Audit</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-title">Threat Intelligence</div>
+                    <ul class="skill-list">
+                        <li>AlienVault OTX</li>
+                        <li>MISP</li>
+                        <li>OpenCTI</li>
+
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-title">Cloud Security</div>
+                    <ul class="skill-list">
+                        <li>Identity & Access Management</li>
+                        <li>Microsoft Defender for Cloud</li>
+                        <li>Access Log Monitoring</li>
+                        <li>Azure Security Integration</li>
+                        <li>CSPM</li>
+                        <li>Container Security</li>
+                        <li>GuardDuty, CloudTrail</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-title">Scripting & Automation</div>
+                    <ul class="skill-list">
+                        <li>Python</li>
+                        <li>Bash</li>
+                        <li>Jupyter Notebooks</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-title">AI & Automation</div>
+                    <ul class="skill-list">
+                        <li>MCP Servers (Model Context Protocol)</li>
+                        <li>AI SOC Agents</li>
+                        <li>N8N SOC Automation Workflows</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section">
+            <h2 class="section-title">// EXPERIENCE</h2>
+            <div class="terminal-box">
+                <div class="terminal-header">Auriseg Cybersecurity Pvt Ltd - Security Enginner</div>
+                <p style="color: #0ff; margin-bottom: 1rem;">Chennai, India | June 2025 - Present</p>
+                <ul style="list-style: none; line-height: 2;">
+                    <li>> <strong style="color: #ffd700;">Handled BEC investigations</strong> including account takeover detection and mailbox rule review</li>
+                    <li>> Conducted DFIR for compromised endpoints with forensic evidence preservation</li>
+                    <li>> <strong style="color: #ffd700;">Developed in-house Threat Intelligence Dashboard</strong> improving detection visibility</li>
+                    <li>> Monitored and triaged 500+ alerts weekly using QRadar, Sentinel, and Falcon</li>
+                    <li>> Performed network incident response analyzing firewall, DNS and proxy logs</li>
+                    <li>> Tuned detection rules reducing false positives with ATT&CK technique mapping</li>
+                    <li>> Implemented Azure security integration & access log monitoring</li>
+                    <li>> Documented incidents with root cause analysis and IR recommendations</li>
+                </ul>
+            </div>
+
+            <div class="terminal-box" style="margin-top: 2rem;">
+                <div class="terminal-header">Education</div>
+                <p style="color: #ff0; font-size: 1.1rem;">B.S. Abdur Rahman Crescent University</p>
+                <p style="color: #0ff;">B.Tech in Computer Science Engineering (Cybersecurity Specialization)</p>
+                <p style="margin-top: 0.5rem;">Oct 2021 - May 2025 | CGPA: 8.21/10</p>
+                <p style="margin-top: 1rem; color: #00ff41;">Rosemary Matriculation Higher Secondary School, Tirunelveli</p>
+                <p>HSC: 87% | SSLC: 85% (Jun 2019 - May 2021)</p>
+            </div>
+
+            <div class="terminal-box" style="margin-top: 2rem;">
+                <div class="terminal-header">Certifications</div>
+                <ul style="list-style: none; line-height: 2;">
+                    <li>> <strong style="color: #ffd700;">EC-Council Certified SOC Analyst (CSA)</strong> - In Progress</li>
+                    <li>> <strong style="color: #ffd700;">Microsoft Security Engineer Associate (AZ-500)</strong> - In Progress</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2 class="section-title">// PROJECTS</h2>
+            <div class="grid">
+                <div class="project-card">
+                    <div class="project-title">Threat Intelligence Dashboard</div>
+                    <p style="line-height: 1.8; margin: 1rem 0;">
+                        Designed and deployed a real-time CTI dashboard integrating AlienVault OTX API for automated IOC enrichment. Implemented geo-mapping and threat scoring to identify malicious IPs, domains, and hashes used in active campaigns.
+                    </p>
+                    <p style="color: #ff0;">Impact: 30% improvement in SOC situational awareness through faster correlation</p>
+                    <a href="https://nizarsocdash.netlify.app" target="_blank" class="project-link">VIEW DASHBOARD</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-title">Smart IoT Attack Prevention System</div>
+                    <p style="line-height: 1.8; margin: 1rem 0;">
+                        Built a Snort-based IDS with custom signatures detecting DDoS, spoofing, scanning, and exploit attempts. Created monitoring dashboard in Python (Dash) visualizing 10,000+ daily traffic events.
+                    </p>
+                    <p style="color: #ff0;">Performance: 12% accuracy improvement through attack simulations using Scapy</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-title">Wazuh SIEM AWS Integration</div>
+                    <p style="line-height: 1.8; margin: 1rem 0;">
+                        Integrated Wazuh SIEM with AWS cloud infrastructure for centralized security monitoring and log management. Configured AWS CloudTrail, VPC Flow Logs, and GuardDuty integration for comprehensive cloud threat detection and compliance monitoring.
+                    </p>
+                    <p style="color: #ff0;">Impact: Enhanced cloud security visibility with real-time threat detection across AWS environments</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-title">Wazuh SIEM MCP Server Integration</div>
+                    <p style="line-height: 1.8; margin: 1rem 0;">
+                        Integrated Wazuh SIEM with MCP server for centralized agent management, alert collection, and compliance monitoring. Developed 3+ security use cases including privilege escalation detection and file integrity monitoring.
+                    </p>
+                    <p style="color: #ff0;">Efficiency: 40% reduction in configuration time with improved operational consistency</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2 class="section-title">// ESTABLISH CONNECTION</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <p style="color: #ff0; font-weight: bold; margin-bottom: 0.5rem;">EMAIL</p>
+                    <a href="mailto:nizarbasim@proton.me">nizarbasim@proton.me</a>
+                </div>
+                <div class="contact-item">
+                    <p style="color: #ff0; font-weight: bold; margin-bottom: 0.5rem;">LINKEDIN</p>
+                    <a href="https://www.linkedin.com/in/nizarbasim/" target="_blank">linkedin.com/in/nizar</a>
+                </div>
+                <div class="contact-item">
+                    <p style="color: #ff0; font-weight: bold; margin-bottom: 0.5rem;">LOCATION</p>
+                    <p style="color: #0ff;">Chennai, Tamil Nadu - 600048</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p style="color: #00ff41;">&copy; 2025 Sheik Nizar Basim B | Defending the Digital Frontier</p>
+        <p style="color: #0ff; margin-top: 0.5rem;">[ SYSTEM STATUS: SECURE ]</p>
+    </footer>
+
+    <script>
+        // Matrix rain effect
+        const canvas = document.getElementById('matrix');
+        const ctx = canvas.getContext('2d');
+
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        const chars = '01アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン';
+        const fontSize = 14;
+        const columns = canvas.width / fontSize;
+        const drops = Array(Math.floor(columns)).fill(1);
+
+        function drawMatrix() {
+            ctx.fillStyle = 'rgba(10, 14, 39, 0.05)';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            ctx.fillStyle = '#00ff41';
+            ctx.font = fontSize + 'px monospace';
+
+            for (let i = 0; i < drops.length; i++) {
+                const text = chars[Math.floor(Math.random() * chars.length)];
+                ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+                if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+                    drops[i] = 0;
+                }
+                drops[i]++;
+            }
+        }
+
+        setInterval(drawMatrix, 50);
+
+        window.addEventListener('resize', () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        });
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
